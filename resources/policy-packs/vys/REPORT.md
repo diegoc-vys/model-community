@@ -21,12 +21,12 @@ Accuracy is measured as **F1** (balance of precision and recall) on the full lab
 
 | policy | age band | zone | F1 |
 |---|---|---|---|
-| PL.SI.000001 | 13–17 | Z1 (remove) | **87.6%** |
-| PL.SI.000002 | 13–17 | Z2 (suppress+warn) | 91.0% |
-| PL.SI.000003 | 13–17 | Z3 (all) | 90.3% |
-| PL.SI.000004 | 13–15 | Z1 (remove) | 91.3% |
-| PL.SI.000005 | 13–15 | Z2 (suppress+warn) | 91.5% |
-| PL.SI.000006 | 13–15 | Z3 (all) | 91.4% |
+| policy-suicidal-content-users-aged-13to17-immediate-deletion | 13–17 | Z1 (remove) | **87.6%** |
+| policy-suicidal-content-users-aged-13to17-algorithmic-suppression-content-warning | 13–17 | Z2 (suppress+warn) | 91.0% |
+| policy-suicidal-content-users-aged-13to17-any-enforcement-action | 13–17 | Z3 (all) | 90.3% |
+| policy-suicidal-content-users-aged-13to15-immediate-deletion | 13–15 | Z1 (remove) | 91.3% |
+| policy-suicidal-content-users-aged-13to15-algorithmic-suppression-content-warning | 13–15 | Z2 (suppress+warn) | 91.5% |
+| policy-suicidal-content-users-aged-13to15-any-enforcement-action | 13–15 | Z3 (all) | 91.4% |
 
 All six land in the **87–92%** range. The headline improvement this round was the 13–17
 "remove" policy, which rose from **85.0% → 87.6%** after re-optimization and trimming its
